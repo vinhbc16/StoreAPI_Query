@@ -1,0 +1,352 @@
+[
+  {
+    "name": "Ghế bành thư giãn",
+    "price": 150.99,
+    "featured": true,
+    "rating": 4.5,
+    "company": "marcos"
+  },
+  {
+    "name": "Bàn ăn gỗ sồi 6 người",
+    "price": 400.00,
+    "featured": false,
+    "rating": 4.8,
+    "company": "liddy"
+  },
+  {
+    "name": "Đèn chùm pha lê",
+    "price": 280.50,
+    "featured": true,
+    "rating": 4.9,
+    "company": "caressa"
+  },
+  {
+    "name": "Tủ quần áo 3 cánh",
+    "price": 300.00,
+    "featured": false,
+    "rating": 4.7,
+    "company": "marcos"
+  },
+  {
+    "name": "Sofa góc chữ L bọc nỉ",
+    "price": 550.00,
+    "featured": true,
+    "rating": 4.9,
+    "company": "caressa"
+  },
+  {
+    "name": "Kệ sách 5 tầng",
+    "price": 120.00,
+    "featured": false,
+    "rating": 4.4,
+    "company": "ikea"
+  },
+  {
+    "name": "Ghế ăn bọc da",
+    "price": 75.00,
+    "featured": false,
+    "rating": 4.1,
+    "company": "liddy"
+  },
+  {
+    "name": "Bàn làm việc thông minh",
+    "price": 250.00,
+    "featured": true,
+    "rating": 4.6,
+    "company": "marcos"
+  },
+  {
+    "name": "Giường ngủ gỗ thông",
+    "price": 350.00,
+    "featured": false,
+    "rating": 4.5,
+    "company": "ikea"
+  },
+  {
+    "name": "Tủ giày dép 2 cánh",
+    "price": 90.00,
+    "featured": true,
+    "rating": 4.3,
+    "company": "ikea"
+  },
+  {
+    "name": "Bàn trà tròn",
+    "price": 110.00,
+    "featured": false,
+    "rating": 4.6,
+    "company": "marcos"
+  },
+  {
+    "name": "Ghế đẩu trang trí",
+    "price": 55.00,
+    "featured": true,
+    "rating": 4.0,
+    "company": "liddy"
+  },
+  {
+    "name": "Kệ TV treo tường",
+    "price": 180.00,
+    "featured": true,
+    "rating": 4.7,
+    "company": "caressa"
+  },
+  {
+    "name": "Sofa đơn",
+    "price": 220.00,
+    "featured": false,
+    "rating": 4.5,
+    "company": "caressa"
+  },
+  {
+    "name": "Bàn trang điểm",
+    "price": 190.00,
+    "featured": false,
+    "rating": 4.8,
+    "company": "marcos"
+  },
+  {
+    "name": "Đèn cây đọc sách",
+    "price": 95.00,
+    "featured": true,
+    "rating": 4.7,
+    "company": "ikea"
+  },
+  {
+    "name": "Tủ bếp mini",
+    "price": 450.00,
+    "featured": true,
+    "rating": 4.9,
+    "company": "liddy"
+  },
+  {
+    "name": "Ghế lười hạt xốp",
+    "price": 85.00,
+    "featured": false,
+    "rating": 4.2,
+    "company": "marcos"
+  },
+  {
+    "name": "Bàn console",
+    "price": 160.00,
+    "featured": false,
+    "rating": 4.6,
+    "company": "caressa"
+  },
+  {
+    "name": "Thảm trải sàn",
+    "price": 130.00,
+    "featured": true,
+    "rating": 4.5,
+    "company": "ikea"
+  },
+  {
+    "name": "Ghế văn phòng Ergonomic",
+    "price": 280.00,
+    "featured": true,
+    "rating": 4.9,
+    "company": "marcos"
+  },
+  {
+    "name": "Tủ đầu giường",
+    "price": 60.00,
+    "featured": false,
+    "rating": 4.4,
+    "company": "ikea"
+  },
+  {
+    "name": "Bàn ăn tròn 4 người",
+    "price": 290.00,
+    "featured": true,
+    "rating": 4.7,
+    "company": "liddy"
+  },
+  {
+    "name": "Kệ góc tường",
+    "price": 70.00,
+    "featured": false,
+    "rating": 4.3,
+    "company": "ikea"
+  },
+  {
+    "name": "Sofa văng",
+    "price": 380.00,
+    "featured": false,
+    "rating": 4.6,
+    "company": "caressa"
+  },
+  {
+    "name": "Gương soi toàn thân",
+    "price": 100.00,
+    "featured": true,
+    "rating": 4.5,
+    "company": "marcos"
+  },
+  {
+    "name": "Ghế quầy bar",
+    "price": 90.00,
+    "featured": false,
+    "rating": 4.4,
+    "company": "liddy"
+  },
+  {
+    "name": "Bàn học sinh",
+    "price": 150.00,
+    "featured": false,
+    "rating": 4.5,
+    "company": "ikea"
+  },
+  {
+    "name": "Tủ sách âm tường",
+    "price": 600.00,
+    "featured": true,
+    "rating": 4.9,
+    "company": "caressa"
+  },
+  {
+    "name": "Ghế rocking chair",
+    "price": 180.00,
+    "featured": true,
+    "rating": 4.8,
+    "company": "marcos"
+  },
+  {
+    "name": "Bàn cafe ngoài trời",
+    "price": 140.00,
+    "featured": false,
+    "rating": 4.5,
+    "company": "liddy"
+  },
+  {
+    "name": "Tủ đa năng",
+    "price": 220.00,
+    "featured": false,
+    "rating": 4.7,
+    "company": "ikea"
+  },
+  {
+    "name": "Sofa Bed",
+    "price": 420.00,
+    "featured": true,
+    "rating": 4.6,
+    "company": "caressa"
+  },
+  {
+    "name": "Bàn phụ",
+    "price": 50.00,
+    "featured": false,
+    "rating": 4.1,
+    "company": "marcos"
+  },
+  {
+    "name": "Ghế gaming",
+    "price": 320.00,
+    "featured": true,
+    "rating": 4.8,
+    "company": "marcos"
+  },
+  {
+    "name": "Tủ rượu",
+    "price": 280.00,
+    "featured": false,
+    "rating": 4.7,
+    "company": "caressa"
+  },
+  {
+    "name": "Đèn bàn làm việc",
+    "price": 65.00,
+    "featured": true,
+    "rating": 4.5,
+    "company": "ikea"
+  },
+  {
+    "name": "Bàn đảo bếp",
+    "price": 700.00,
+    "featured": true,
+    "rating": 4.9,
+    "company": "liddy"
+  },
+  {
+    "name": "Kệ gia vị",
+    "price": 40.00,
+    "featured": false,
+    "rating": 4.2,
+    "company": "ikea"
+  },
+  {
+    "name": "Ghế sofa tình yêu",
+    "price": 250.00,
+    "featured": true,
+    "rating": 4.7,
+    "company": "caressa"
+  },
+  {
+    "name": "Tủ lưu trữ hồ sơ",
+    "price": 180.00,
+    "featured": false,
+    "rating": 4.6,
+    "company": "marcos"
+  },
+  {
+    "name": "Bàn gấp thông minh",
+    "price": 130.00,
+    "featured": true,
+    "rating": 4.5,
+    "company": "ikea"
+  },
+  {
+    "name": "Ghế Papasan",
+    "price": 200.00,
+    "featured": false,
+    "rating": 4.8,
+    "company": "liddy"
+  },
+  {
+    "name": "Tủ trưng bày",
+    "price": 350.00,
+    "featured": true,
+    "rating": 4.7,
+    "company": "caressa"
+  },
+  {
+    "name": "Đèn ngủ cảm ứng",
+    "price": 55.00,
+    "featured": false,
+    "rating": 4.6,
+    "company": "ikea"
+  },
+  {
+    "name": "Bàn ăn mở rộng",
+    "price": 500.00,
+    "featured": true,
+    "rating": 4.9,
+    "company": "marcos"
+  },
+  {
+    "name": "Ghế Ottoman",
+    "price": 95.00,
+    "featured": false,
+    "rating": 4.4,
+    "company": "caressa"
+  },
+  {
+    "name": "Kệ treo quần áo",
+    "price": 80.00,
+    "featured": true,
+    "rating": 4.3,
+    "company": "ikea"
+  },
+  {
+    "name": "Tủ sách cho bé",
+    "price": 110.00,
+    "featured": false,
+    "rating": 4.7,
+    "company": "liddy"
+  },
+  {
+    "name": "Sofa da thật",
+    "price": 950.00,
+    "featured": true,
+    "rating": 5.0,
+    "company": "caressa"
+  }
+]
