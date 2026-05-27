@@ -348,5 +348,55 @@
     "featured": true,
     "rating": 5.0,
     "company": "caressa"
+  },
+  {
+    "name": "Bàn làm việc đứng",
+    "price": 300.00,
+    "featured": false,
+    "rating": 4.6,
+    "company": "marcos"
+  },
+  {
+    "name": "Ghế thư giãn ngoài trời",
+    "price": 180.00,
+    "featured": true,
+    "rating": 4.8,
+    "company": "liddy"
+  },
+  {
+    "name": "Tủ quần áo âm tường",
+    "price": 800.00,
+    "featured": true,
+    "rating": 4.9,
+    "company": "caressa"
+  },
+  {
+    "name": "Bàn ăn gấp gọn",
+    "price": 220.00,
+    "featured": false,
+    "rating": 4.5,
+    "company": "ikea"
+  },
+  {
+    "name": "Ghế sofa góc da",
+    "price": 700.00,
+    "featured": true,
+    "rating": 4.9,
+    "company": "caressa"
+  },
+  {
+    "name": "Tủ đầu giường có ngăn kéo",
+    "price": 80.00,
+    "featured": false,
+    "rating": 4.6,
+    "company": "marcos"
+  },
+  {
+    "name": "Bàn làm việc có kệ sách",
+    "price": 250.00,
+    "featured": true,
+    "rating": 4.7,
+    "company": "liddy"
   }
 ]
+
